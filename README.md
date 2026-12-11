@@ -748,10 +748,11 @@ body {
 }
 ```
 ## OUTPUT:
-![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_index.html.png)
-![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_menu.html.png)
-![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_administration.html.png)
-![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_contact.html.png)
+<img width="1198" height="1799" alt="_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_index html" src="https://github.com/user-attachments/assets/a9de5103-1714-43dd-94f5-3b0ec692697d" />
+<img width="1198" height="2439" alt="_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_menu html" src="https://github.com/user-attachments/assets/ee3fc6c7-3239-4ccd-91f6-2f7acd1a9ff1" />
+<img width="1198" height="1565" alt="_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_administration html" src="https://github.com/user-attachments/assets/5a91f030-60c2-4c44-bfa3-b9717a0f9410" />
+<img width="1198" height="1260" alt="_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_contact html" src="https://github.com/user-attachments/assets/8b76dd40-ecdb-4cad-8a8d-d7869bc8f8b8" />
+
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
