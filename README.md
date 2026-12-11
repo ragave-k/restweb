@@ -28,7 +28,9 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 ## PROGRAM:
+
 index.html
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -186,9 +188,9 @@ menu.html
     </footer>
 </body>
 </html>
-
+```
 administration.html
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -252,9 +254,9 @@ administration.html
     </footer>
 </body>
 </html>
-
+```
 contact.html
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -326,9 +328,9 @@ contact.html
     </footer>
 </body>
 </html>
-
+```
 style.css
-
+```
 * {
     box-sizing: border-box;
 }
@@ -744,7 +746,7 @@ body {
         height: 280px;
     }
 }
-
+```
 ## OUTPUT:
 ![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_index.html.png)
 ![alt text](_C__Users_acer_Documents_Web%20exp%205_restweb_restaurant_menu.html.png)
